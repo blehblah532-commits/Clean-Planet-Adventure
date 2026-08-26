@@ -1,0 +1,8 @@
+{
+  "name": "Clean Planet Adventure",
+  "description": "Game edukasi petualangan interaktif untuk belajar memilah sampah dan menjaga kelestarian lingkungan hidup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
